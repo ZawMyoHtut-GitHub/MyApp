@@ -4,13 +4,16 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { MaxContentWidth, Spacing } from '@/constants/theme';
+import { useAppLanguage } from '@/components/language-context';
 
 export default function SecondScreen() {
+  const { language } = useAppLanguage();
+
   return (
     <ThemedView style={styles.container}>
       <SafeAreaView style={styles.safeArea}>
         <ThemedText type="title" style={styles.title}>
-          ဒုတိယစာမျက်နှာ
+          {language === 'en' ? 'Second page' : 'ဒုတိယစာမျက်နှာ'}
         </ThemedText>
       </SafeAreaView>
     </ThemedView>
