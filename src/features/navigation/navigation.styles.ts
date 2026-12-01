@@ -14,7 +14,7 @@ export const styles = StyleSheet.create({
     gap: 14,
   },
   logo: { width: 44, height: 44, borderRadius: 12 },
-  appName: { fontSize: 20, fontWeight: '700' },
+  appName: { fontSize: 15, fontWeight: '700' },
   groupHeading: {
     flexDirection: 'row',
     alignItems: 'center',

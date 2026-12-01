@@ -1,17 +1,18 @@
 {
   "expo": {
-    "name": "MyApp",
-    "slug": "MyApp",
+    "name": "Police Pension Services",
+    "slug": "ppas",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/images/Police_pension.png",
+      "bundleIdentifier": "com.policepensionservices.zmh"
     },
     "android": {
-      "package": "com.zmh.myapp",
+      "package": "com.policepensionservices.zmh",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -26,14 +27,16 @@
     },
     "plugins": [
       "expo-router",
+      "react-native-document-scanner-plugin",
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#e6fefe",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "imageWidth": 150
         }
-      ]
+      ],
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,
@@ -46,7 +49,7 @@
         }
       },
       "eas": {
-        "projectId": "d83fac63-3bd8-46f1-ae81-a052170dc290"
+        "projectId": "c4c9a8a1-3e2c-45f5-887a-5b6751bbee0b"
       }
     }
   }

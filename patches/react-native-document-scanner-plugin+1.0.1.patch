@@ -1,0 +1,22 @@
+diff --git a/node_modules/react-native-document-scanner-plugin/android/build.gradle b/node_modules/react-native-document-scanner-plugin/android/build.gradle
+index b42c632..fdde60e 100644
+--- a/node_modules/react-native-document-scanner-plugin/android/build.gradle
++++ b/node_modules/react-native-document-scanner-plugin/android/build.gradle
+@@ -3,7 +3,7 @@ buildscript {
+         repositories {
+             google()
+             mavenCentral()
+-            jcenter()
++            
+         }
+ 
+         dependencies {
+@@ -50,7 +50,7 @@ repositories {
+     }
+     google()
+     mavenCentral()
+-    jcenter()
++    
+ }
+ 
+ dependencies {

@@ -27,7 +27,9 @@ export default function RootLayout() {
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <GestureHandlerRootView style={{ flex: 1 }}>
         <LanguageContext.Provider value={{ language, setLanguage }}>
-          <Stack screenOptions={{ headerShown: false }} />
+        <Stack screenOptions={{ headerShown: false }}>
+          <Stack.Screen name="scanner" options={{ presentation: 'fullScreenModal' }} />
+        </Stack>
         </LanguageContext.Provider>
       </GestureHandlerRootView>
     </ThemeProvider>

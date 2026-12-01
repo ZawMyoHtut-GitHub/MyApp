@@ -18,6 +18,7 @@ export const translations: Record<AppLanguage, {
   secondTitle: string;
   settingsTitle: string;
   sampleTitle: (pageNumber: number) => string;
+  scannerButton: string;
 }> = {
   en: {
     drawer: { index: 'Home', second: 'Page 2', settings: 'Settings', ...sampleLabels('en') },
@@ -32,6 +33,7 @@ export const translations: Record<AppLanguage, {
     secondTitle: 'Second page',
     settingsTitle: 'Settings',
     sampleTitle: (pageNumber) => `Sample page ${pageNumber}`,
+    scannerButton: 'Scan a document',
   },
   my: {
     drawer: { index: 'ပင်မ', second: 'ဒုတိယ', settings: 'ဆက်တင်', ...sampleLabels('my') },
@@ -46,5 +48,6 @@ export const translations: Record<AppLanguage, {
     secondTitle: 'ဒုတိယစာမျက်နှာ',
     settingsTitle: 'ဆက်တင်',
     sampleTitle: (pageNumber) => `စမ်းသပ်စာမျက်နှာ ${burmeseNumbers(pageNumber)}`,
+    scannerButton: 'စာရွက်စာတမ်းစကင်ဖတ်ရန်',
   },
 };

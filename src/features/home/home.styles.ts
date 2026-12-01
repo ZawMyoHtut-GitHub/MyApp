@@ -16,4 +16,14 @@ export const styles = StyleSheet.create({
     paddingHorizontal: Spacing.four,
     paddingVertical: Spacing.four,
   },
+  scannerButton: {
+    backgroundColor: '#2563eb',
+    borderRadius: 14,
+    paddingHorizontal: 22,
+    paddingVertical: 14,
+  },
+  scannerButtonText: {
+    color: '#ffffff',
+    fontWeight: '700',
+  },
 });

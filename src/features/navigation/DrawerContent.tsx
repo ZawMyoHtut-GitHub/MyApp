@@ -34,7 +34,7 @@ export function DrawerContent(props: DrawerContentComponentProps) {
     <View style={styles.container}>
       <View style={styles.branding}>
         <Image source={require('@/assets/images/icon.png')} style={styles.logo} />
-        <Text style={[styles.appName, { color: foreground }]}>MyApp</Text>
+        <Text style={[styles.appName, { color: foreground }]}>Police Pension Services</Text>
       </View>
 
       <DrawerContentScrollView

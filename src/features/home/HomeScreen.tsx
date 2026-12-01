@@ -1,3 +1,5 @@
+import { router } from 'expo-router';
+import { Pressable } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { ThemedText } from '@/components/themed-text';
@@ -15,6 +17,9 @@ export default function HomeScreen() {
         <ThemedText type="title" style={styles.title}>
           {translations[language].homeTitle}
         </ThemedText>
+        <Pressable style={styles.scannerButton} onPress={() => router.push('/scanner')}>
+          <ThemedText style={styles.scannerButtonText}>{translations[language].scannerButton}</ThemedText>
+        </Pressable>
       </SafeAreaView>
     </ThemedView>
   );
